@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      context: .
+    image: marcelofabiano/cep-race
+    container_name: cep-race
+    tty: true
+    stdin_open: true
